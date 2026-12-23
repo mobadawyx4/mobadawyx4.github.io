@@ -270,9 +270,17 @@ main {
 
 .card-actions {
   display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
   margin-top: auto;
+}
+
+.card-actions .btn {
+  width: 100%;
+  gap: 8px;
+}
+
+.card-actions .btn svg {
+  display: block;
+  flex: none;
 }
 
 .chips {
