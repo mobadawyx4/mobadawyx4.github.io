@@ -10,8 +10,8 @@ A dark, minimal, static personal homepage with:
 
 - A top navigation bar (`MOBADAWYx4`, Projects, About)
 - A centered hero: circular portrait, name, title, and social links
-  (GitHub, LinkedIn, Facebook, X, Bugcrowd)
-- A **Projects** section with four project cards (MetaClean, BundleScope, bug-bounty-arsenal, VideoMusicRemover AI)
+  (GitHub, LinkedIn, Facebook, X, Bugcrowd, Medium)
+- A **Projects** section with four project cards (MetaClean, js-secret-scanner, bug-bounty-toolkit, VideoMusicRemover AI)
 - An **About** section
 - A simple 404 page
 
