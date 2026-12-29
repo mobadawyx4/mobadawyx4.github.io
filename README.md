@@ -11,7 +11,7 @@ A dark, minimal, static personal homepage with:
 - A top navigation bar (`MOBADAWYx4`, Projects, About)
 - A centered hero: circular portrait, name, title, and social links
   (GitHub, LinkedIn, Facebook, X, Bugcrowd, Medium)
-- A **Projects** section with four project cards (MetaClean, js-secret-scanner, bug-bounty-toolkit, VideoMusicRemover AI)
+- A **Projects** section with four project cards (featured: Tasmee3 — سمّع; then MetaClean, bug-bounty-toolkit, VideoMusicRemover AI)
 - An **About** section
 - A simple 404 page
 
@@ -28,6 +28,7 @@ is set on every page.
 | `404.html` | Custom GitHub Pages 404 page |
 | `assets/photo.webp` | 640×640 portrait (WebP, metadata stripped) |
 | `assets/favicon.svg` | Site icon |
+| `assets/tasmee3-logo.png` | Tasmee3 (سمّع) logo used on the featured project card (512×512 PNG, from the Tasmee3 repo) |
 | `README.md` | This file |
 
 ## How to update
